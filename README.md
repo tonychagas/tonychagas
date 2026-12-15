@@ -1,16 +1,18 @@
-## Hi there 👋
+# Tony Chagas
 
-<!--
-**tonychagas/tonychagas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Director of Technology & Innovation @ TYX Tech | Full-Stack AI Engineering**
 
-Here are some ideas to get you started:
+Autonomous agents, RAG, MCP, Next.js/TypeScript and .NET — with AI governance and LGPD.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Production proof
+
+- **8 autonomous video agents** with **439 registered publications** (historical registry)
+- Multi-tenant **.NET ERP** and **TMS** systems in production for B2B clients
+- **Do Zero ao Deploy com IA Agêntica** — training on building and shipping systems with AI agents
+- Own **MCP servers** and agent governance practices
+
+## Focus
+
+AI architecture · autonomous agents · RAG · MCP · SaaS/ERP · technology, tax and governance law
+
+🌐 [tyxtech.com.br](https://tyxtech.com.br) · 💼 [LinkedIn](https://www.linkedin.com/in/tonychagas) · 📍 São Paulo, Brazil
